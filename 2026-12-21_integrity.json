@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "git_commit": "888ce770802242c724f1ddd9fe636a9a0d6c66ee",
+  "git_commit": "6b7a795bb23ee3aed1349f4a5106fbf189589772",
   "frozen_files": {
     "v3_strategy.py": "81d5015ff6bf86a937d69e453fd3e80ba4bfc4cbc0eb40275f88f11eeea70b4f",
     "signals.py": "2d872db451553c50661a2440c9a4ffe9232a511b030a04014f3240acfc45815c",
